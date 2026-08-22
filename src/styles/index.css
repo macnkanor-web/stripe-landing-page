@@ -1,0 +1,89 @@
+:root {
+  /* Colors */
+  --color-purple: #635bff;
+  --color-purple-dark: #5851e0;
+  --color-navy: #0a2540;
+  --color-navy-light: #425466;
+  --color-text: #0a2540;
+  --color-text-muted: #697386;
+  --color-bg: #ffffff;
+  --color-bg-alt: #f6f9fc;
+  --color-border: #e6ebf1;
+
+  /* Spacing scale */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+
+  /* Typography */
+  --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 2rem;
+  --font-size-2xl: 3rem;
+
+  /* Layout */
+  --max-width: 1200px;
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+.top-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.top-gradient {
+  position: absolute;
+  top: -5%;
+  right: 5%;
+  width: 30%;
+  height: 150%;
+  background: linear-gradient(
+    165deg,
+    #a5c4f5 0%,
+    #f5a962 30%,
+    #f472b6 55%,
+    #d946ef 75%,
+    #818cf8 100%
+  );
+  filter: blur(30px);
+  opacity: 1;
+  z-index: -1;
+  transform: rotate(15deg);
+  mask-image: linear-gradient(to left, black 20%, transparent 70%);
+  -webkit-mask-image: linear-gradient(to left, black 20%, transparent 70%);
+}

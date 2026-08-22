@@ -1,0 +1,82 @@
+.logo-bar {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 2rem 0;
+  border-top: 1px solid #e6ebf1;
+  border-bottom: 1px solid #e6ebf1;
+  background: #ffffff;
+}
+
+.logo-bar__scroller {
+  overflow-x: auto;
+  cursor: grab;
+  scrollbar-width: none;
+}
+
+.logo-bar__scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.logo-bar__scroller.is-dragging {
+  cursor: grabbing;
+}
+
+.logo-bar__scroller.is-dragging .logo-bar__track {
+  animation-play-state: paused;
+}
+
+.logo-bar__scroller:hover .logo-bar__track {
+  animation-play-state: paused;
+}
+
+.logo-bar__track {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  width: max-content;
+  animation: logo-scroll 25s linear infinite;
+}
+
+.logo-bar__item {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.logo-bar__icon {
+  height: 28px;
+  width: auto;
+  opacity: 0.9;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.logo-bar__item:hover .logo-bar__icon {
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+.logo-bar__fade {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 80px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.logo-bar__fade--left {
+  left: 0;
+  background: linear-gradient(to right, #ffffff, transparent);
+}
+
+.logo-bar__fade--right {
+  right: 0;
+  background: linear-gradient(to left, #ffffff, transparent);
+}
+
+@keyframes logo-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}

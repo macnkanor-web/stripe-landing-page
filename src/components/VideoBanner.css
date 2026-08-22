@@ -1,0 +1,129 @@
+.video-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  margin: var(--space-2xl) auto;
+  max-width: var(--max-width);
+  min-height: 420px;
+  display: flex;
+  align-items: flex-end;
+  background: #0a0a12;
+}
+
+.video-banner__glow {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    #4f46e5 0%,
+    #a855f7 30%,
+    #ec4899 55%,
+    #f97316 80%,
+    #4f46e5 100%
+  );
+  filter: blur(50px);
+  opacity: 0.7;
+}
+
+.video-banner__glow::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 70%, rgba(0,0,0,0.6), transparent 60%);
+}
+
+.video-banner__inner {
+  position: relative;
+  z-index: 1;
+  padding: var(--space-xl) var(--space-md) var(--space-2xl);
+  color: white;
+}
+
+.video-banner__eyebrow {
+  font-size: var(--font-size-sm);
+  color: rgba(255,255,255,0.7);
+  margin-bottom: var(--space-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.video-banner__title {
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  max-width: 600px;
+  line-height: 1.3;
+  margin-bottom: var(--space-lg);
+}
+
+.video-banner__cta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  background: white;
+  color: var(--color-navy);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+}
+
+.video-banner__cta:hover {
+  background: #f0f0f0;
+}
+
+.video-banner__play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--color-navy);
+  color: white;
+  font-size: 0.6rem;
+}
+
+@media (max-width: 1200px) {
+  .video-banner {
+    margin-left: var(--space-md);
+    margin-right: var(--space-md);
+  }
+}
+
+@media (max-width: 800px) {
+  .video-banner {
+    min-height: 320px;
+  }
+
+  .video-banner__title {
+    font-size: var(--font-size-lg);
+  }
+}
+
+@media (max-width: 480px) {
+  .video-banner {
+    min-height: 260px;
+    margin-left: var(--space-sm);
+    margin-right: var(--space-sm);
+    margin-top: var(--space-xl);
+    margin-bottom: var(--space-xl);
+  }
+
+  .video-banner__inner {
+    padding: var(--space-md) var(--space-sm) var(--space-lg);
+  }
+
+  .video-banner__eyebrow {
+    font-size: 0.7rem;
+  }
+
+  .video-banner__title {
+    font-size: 1.15rem;
+    margin-bottom: var(--space-sm);
+  }
+
+  .video-banner__cta {
+    padding: 0.6rem 1.1rem;
+    font-size: 0.8rem;
+  }
+}

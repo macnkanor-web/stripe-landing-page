@@ -1,0 +1,154 @@
+.navbar {
+  padding: var(--space-sm) 0;
+  position: relative;
+  z-index: 10;
+  background: transparent;
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.navbar-logo {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.navbar-links a {
+  font-size: var(--font-size-sm);
+  color: var(--color-navy);
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.navbar-links a:hover {
+  color: var(--color-navy);
+}
+
+.arrow {
+  font-size: 0.65rem;
+  color: var(--color-text-muted);
+  opacity: 0.7;
+}
+
+.navbar-divider {
+  color: var(--color-border);
+  opacity: 0.6;
+  font-size: 0.9rem;
+}
+
+.navbar-guide {
+  color: var(--color-navy) !important;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.navbar-guide-icon {
+  color: var(--color-purple);
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.navbar-signin {
+  font-size: var(--font-size-sm);
+  color: var(--color-navy-light);
+  border: 1px solid var(--color-border);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+}
+
+.navbar-signin:hover {
+  border-color: var(--color-navy-light);
+}
+
+.navbar-cta {
+  background: var(--color-purple);
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.navbar-cta:hover {
+  background: var(--color-purple-dark);
+}
+
+.arrow-right {
+  font-size: 0.9rem;
+}
+
+.navbar-toggle {
+  display: none;
+  font-size: 1.4rem;
+  background: none;
+  border: none;
+  color: var(--color-navy);
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+}
+
+.navbar-mobile-menu {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .navbar-links,
+  .navbar-actions {
+    display: none;
+  }
+
+  .navbar-toggle {
+    display: block;
+  }
+
+  .navbar-mobile-menu {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-top: 1px solid var(--color-border);
+    padding: var(--space-md) var(--space-md);
+    gap: var(--space-md);
+  }
+
+  .navbar-mobile-menu a {
+    font-size: var(--font-size-base);
+    color: var(--color-navy);
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .navbar-mobile-menu a:last-of-type {
+    border-bottom: none;
+  }
+
+  .navbar-cta--mobile {
+    justify-content: center;
+    margin-top: var(--space-sm);
+    padding: 0.85rem 1rem;
+  }
+}
